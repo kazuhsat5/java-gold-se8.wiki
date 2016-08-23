@@ -31,7 +31,8 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 * **app_user_id** int<br />
 付与対象のアプリユーザID<br />
 * **item_info** array<br />
-付与したアイテムの詳細情報<br />
+付与したアイテムの詳細情報
+** test
 * **point** int<br />
 付与したアイテムを使用することで得られるポイント
 * **used** int<br />
