@@ -24,11 +24,11 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 -X POST
 ```
 
-レスポンス
+**レスポンス**
 
-id int
+* **id** int
 アイテム付与のID
-app_user_id int
+* **app_user_id** int
 アイテムを付与したユーザのID
 item_info array
 付与したアイテムの詳細情報
