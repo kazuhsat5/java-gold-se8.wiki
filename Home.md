@@ -36,11 +36,11 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 付与したアイテムから得られるポイント
 * **used** int<br />
 アイテム消費フラグ（付与した時点では未使用のため必ず0が返る）
-* **expires** String<br />
+* **expires** string<br />
 アイテムの使用期限（Atomフォーマット）
-* **created** String<br />
+* **created** string<br />
 アイテム付与が行われた日時
-* **modified** String<br />
+* **modified** string<br />
 アイテム付与が更新された日時（createdと同じ値が返る）
 * **links** array<br />
 このAPIのコールに関連するHATEOASリンク
