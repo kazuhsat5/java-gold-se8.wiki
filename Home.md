@@ -12,7 +12,7 @@
 
 **リクエスト**
 
-* item_id int required<br />
+* **item_id** int _required_<br />
 取得するアイテムのID
 
 **サンプルリクエスト**
@@ -23,7 +23,7 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 -H 'X-Zapp-Code: <Access Token>' \
 -X POST
 ```
-<p style="color:red">aaaa</p>
+
 レスポンス
 
 id int
