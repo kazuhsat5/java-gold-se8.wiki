@@ -16,12 +16,12 @@ item_id int requred 取得するアイテムのID
 サンプルリクエスト
 ```
 $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
--H 'X-Zapp-Version: <font color="red"><Version></font>' \
+-H 'X-Zapp-Version: <Version>' \
 -H 'X-Zapp-OS: <OS>' \
 -H 'X-Zapp-Code: <Access Token>' \
 -X POST
 ```
-
+<p style="color:red">aaaa</p>
 レスポンス
 
 id int
@@ -78,3 +78,8 @@ links array
     ]
 }
 ```
+***
+
+***
+
+***
