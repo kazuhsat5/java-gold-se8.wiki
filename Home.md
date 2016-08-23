@@ -16,9 +16,9 @@ item_id int requred 取得するアイテムのID
 サンプルリクエスト
 ```
 $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
--H 'X-Zapp-Version: 1.0.0' \
--H 'X-Zapp-OS: android' \
--H 'X-Zapp-Code: 48965ff71bb56f01408ce6cea798ba36025d8b3f' \
+-H 'X-Zapp-Version: <font color="red"><Version></font>' \
+-H 'X-Zapp-OS: <OS>' \
+-H 'X-Zapp-Code: <Access Token>' \
 -X POST
 ```
 
