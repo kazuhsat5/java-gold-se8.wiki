@@ -35,8 +35,8 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 * **point** int<br />
 付与したアイテムを使用することで得られるポイント
 * **used** int<br />
-アイテム消費フラグ
-> Note: 付与した時点では未使用のため必ず0が返る
+アイテム消費フラグ<br />
+格納される値は「0」あるいは「1」であり、付与時点では「0」のみとなる
 * **expires** string<br />
 アイテムの使用期限（Atomフォーマット）
 * **created** string<br />
