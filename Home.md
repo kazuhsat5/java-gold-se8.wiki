@@ -12,7 +12,7 @@
 
 **リクエスト**
 
-item_id int requred<br />
+* item_id int required<br />
 取得するアイテムのID
 
 **サンプルリクエスト**
