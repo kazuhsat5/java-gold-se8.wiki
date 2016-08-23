@@ -13,7 +13,7 @@
 
 * **item_id** int _required_<br />
 付与するアイテムのID<br />
-Maximum Length: 20
+最大長：20
 
 **サンプルリクエスト**
 ```
@@ -27,15 +27,16 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 **レスポンス**
 
 * **id** int<br />
-アイテム付与のID
+アイテム付与管理ID<br />
 * **app_user_id** int<br />
-アイテムを付与したユーザのID
+付与対象のアプリユーザID<br />
 * **item_info** array<br />
-付与したアイテムの詳細情報
+付与したアイテムの詳細情報<br />
 * **point** int<br />
-付与したアイテムから得られるポイント
+付与したアイテムを使用することで得られるポイント
 * **used** int<br />
-アイテム消費フラグ（付与した時点では未使用のため必ず0が返る）
+アイテム消費フラグ
+> Note: 付与した時点では未使用のため必ず0が返る
 * **expires** string<br />
 アイテムの使用期限（Atomフォーマット）
 * **created** string<br />
