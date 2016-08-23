@@ -1,6 +1,6 @@
 ### アイテム取得API ###
 
-
+| POST | /v1/me/items/add |
 
 
 
