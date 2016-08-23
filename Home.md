@@ -26,26 +26,26 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 
 **レスポンス**
 
-* **id** int
+* **id** int<br />
 アイテム付与のID
-* **app_user_id** int
+* **app_user_id** int<br />
 アイテムを付与したユーザのID
-item_info array
+* **item_info** array<br />
 付与したアイテムの詳細情報
-point int
+* **point** int<br />
 付与したアイテムから得られるポイント
-used int
+* **used** int<br />
 アイテム消費フラグ（付与した時点では未使用のため必ず0が返る）
-expires String
+* **expires** String<br />
 アイテムの使用期限（Atomフォーマット）
-created String
-アイテム付与が行われた日時。
-modified String
-アイテム付与が更新された日時（createdと同じ値が返る）。
-links array
+* **created** String<br />
+アイテム付与が行われた日時
+* **modified** String<br />
+アイテム付与が更新された日時（createdと同じ値が返る）
+* **links** array<br />
 このAPIのコールに関連するHATEOASリンク
 
-サンプルレスポンス
+**サンプルレスポンス**
 ```
 {
     "id": "95",
