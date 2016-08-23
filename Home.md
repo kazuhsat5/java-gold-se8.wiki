@@ -50,8 +50,8 @@ links array
     "app_user_id": null,
     "item_info": {
         "id": 98,
-        "name": "\u56de\u5fa9BOX\uff08\u6c34\uff09",
-        "description": "\u53ef\u5909\u30cf\u30fc\u30c8\u4ed8\u4e0e\u30a2\u30a4\u30c6\u30e0\uff08\u30ea\u30ef\u30fc\u30c9\uff09",
+        "name": "ハート回復ボックス（20ハート）",
+        "description": "20ハート回復できるアイテム",
         "point": 0
     },
     "point": 20,
@@ -62,17 +62,17 @@ links array
     "links": [
         {
             "rel": "self",
-            "items": "http:\/\/zapp.kazuhsat.com\/v1\/me\/items\/add",
+            "items": "http://zapp.kazuhsat.com/v1/me/items/add",
             "method": "POST"
         },
         {
             "rel": "list_items",
-            "items": "http:\/\/zapp.kazuhsat.com\/v1\/me\/items",
+            "items": "http://zapp.kazuhsat.com/v1/me/items",
             "method": "GET"
         },
         {
             "rel": "use_items",
-            "items": "http:\/\/zapp.kazuhsat.com\/v1\/me\/items",
+            "items": "http://zapp.kazuhsat.com/v1/me/items",
             "method": "POST"
         }
     ]
