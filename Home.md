@@ -13,7 +13,7 @@
 リクエスト
 item_id int requred 取得するアイテムのID
 
-** サンプルリクエスト **
+**サンプルリクエスト**
 ```
 $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 -H 'X-Zapp-Version: <App Version>' \
