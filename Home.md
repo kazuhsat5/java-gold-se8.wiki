@@ -54,7 +54,7 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 * **links** array<br />
 このAPIのコールに関連するHATEOASリンク
   * **rel** string<br>
-  続けて利用することが可能なURL
+  URL
   * **href** string<br />
   リンク関係
   * **method** string<br />
