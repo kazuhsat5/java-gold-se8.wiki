@@ -11,6 +11,7 @@
 </p>
 
 **リクエスト**
+
 item_id int requred<br />
 取得するアイテムのID
 
