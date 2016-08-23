@@ -1,6 +1,9 @@
 ### アイテム取得API ###
 
-| POST | /v1/me/items/add |
+<table>
+<th>POST</th>
+<td>/v1/me/items/add</td>
+</table>
 
 
 
