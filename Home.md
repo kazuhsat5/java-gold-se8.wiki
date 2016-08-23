@@ -52,13 +52,13 @@ $ curl 'http://zapp.mzs.j-comi.com/v1/me/items' \
 * **modified** string<br />
 アイテム付与データ更新日時（Atom形式）<br />
 * **links** array<br />
-このAPIのコールに関連するHATEOASリンク
+HATEOASリンク
   * **rel** string<br>
   リンク関係
   * **href** string<br />
   URL
   * **method** string<br />
-  コールに求められるHTTPメソッド
+  HTTPメソッド
   
 
 **サンプルレスポンス**
